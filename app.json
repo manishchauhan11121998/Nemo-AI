@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Nemo",
+    "slug": "nemo-finance",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F5F7F4"
+    },
+    "android": {
+      "package": "com.nemo.finance",
+      "adaptiveIcon": {
+        "backgroundColor": "#DDF4E8"
+      }
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}
